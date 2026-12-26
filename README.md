@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Ma'sudbek 👋
 
-<!--
-**Masudbek-dev/Masudbek-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Student | Independent Developer | History Enthusiast
 
-Here are some ideas to get you started:
+I'm an aspiring university student interested in technology, historical research, digital education, and building meaningful projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured Projects
+
+### O'ZBEK XAZINASI
+An independent digital platform dedicated to preserving and presenting Uzbek history, historical figures, books, maps, and educational articles.
+
+- Website: https://ozbek-xazinasi-vercel-tayyor-v5.vercel.app/
+- Role: Founder & Developer
+
+### Turon Fathi: 1404
+A historical strategy game inspired by the Timurid era, combining historical geography, diplomacy, economics, and strategic gameplay.
+
+## 🎯 Interests
+- Computer Science & Web Development
+- History and Historical Research
+- Digital Education
+- Strategy Game Development
+
+## 🌍 My Goal
+
+To combine technology, creativity, and research to develop projects that create educational and cultural value.
