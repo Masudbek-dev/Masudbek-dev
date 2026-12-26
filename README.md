@@ -12,6 +12,13 @@ A digital platform preserving Uzbek history through historical figures, books, m
 **Live:** [Visit the platform](https://ozbek-xazinasi-vercel-tayyor-v5.vercel.app/)  
 **Role:** Founder and developer
 
+### O'zbek Xazinasi YouTube Channel
+A channel sharing history, Central Asian civilizations, historical research, and documentaries.
+
+**Channel:** [Visit O'zbek Xazinasi](https://www.youtube.com/channel/UCnIRoa-4nVoGC-Zul7fnN_Q)
+
+**First documentary:** *Who Are the Uzbeks?*
+
 ### Turon Fathi: 1404
 A historical strategy game inspired by the Timurid era, featuring geography, diplomacy, economics, and strategic gameplay.
 
